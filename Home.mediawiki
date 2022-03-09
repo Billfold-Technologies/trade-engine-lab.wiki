@@ -1,0 +1,5 @@
+Welcome to the trade-engine-lab wiki!
+
+Introduction:
+
+Trade engines are used to render day trade scripts embedded in the billfold's architecture. The virtual chipset reads SBM/PBM/BFT  code of instruction (CoI) to render near real time trade data. Trade engine GUI models are used to develop interfaces that may be licensed and registered for deployment. A standard model trade engine UI template is used to calibrate to specification. Platforms are categorized industrial specific themes that read schematic documents and CLI based scripts. 
